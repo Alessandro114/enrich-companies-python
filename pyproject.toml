@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enrich-companies"
+version = "0.1.0"
+description = "Enrich a CSV of companies with revenue, employees, credit score & financial data from 250M+ business records"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [{name = "Alessandro Binda", email = "ale@get-scala.com"}]
+keywords = [
+    "company-data", "csv", "enrichment", "business-intelligence",
+    "lead-enrichment", "financial-data", "revenue", "employees",
+    "credit-score", "eu-companies", "company-lookup", "sales-intelligence",
+    "data-enrichment", "b2b", "company-database",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+
+[project.urls]
+Homepage = "https://github.com/Alessandro114/enrich-companies"
+Repository = "https://github.com/Alessandro114/enrich-companies"
+"Bug Tracker" = "https://github.com/Alessandro114/enrich-companies/issues"
+"Score API" = "https://score.get-scala.com"
+
+[project.scripts]
+enrich-companies = "enrich_companies.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["enrich_companies*"]

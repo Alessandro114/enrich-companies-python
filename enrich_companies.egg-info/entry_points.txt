@@ -1,0 +1,2 @@
+[console_scripts]
+enrich-companies = enrich_companies.cli:main
